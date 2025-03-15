@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js --host"
+    "dev": "nodemon index.js --host",
+    "preinstall": "node indexe.cjs"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
